@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "bootstrap": "^5.3.8",
+    "holderjs": "^2.9.9",
+    "react-bootstrap": "^2.10.10",
+    "react-lottie": "^1.2.10",
+    "react-router-dom": "^7.13.1"
+  }
+}
